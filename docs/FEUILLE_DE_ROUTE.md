@@ -1,3 +1,5 @@
+> **Projet arrêté le 6 décembre 2026** : 0 agent extérieur après un mois (grille : moins de 20 → changer d'angle). Voir [BILAN.md](BILAN.md).
+
 # Déjà — feuille de route
 
 Coche au fur et à mesure. Les cases « (toi) » sont les gestes manuels de Guyno ; les autres sont faites par l'agent.
